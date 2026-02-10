@@ -21,3 +21,4 @@ This project is ready to be hosted on [Vercel](https://vercel.com/).
 - Floating heart background.
 - Responsive design for mobile and desktop.
 - Built with HTML, CSS, JavaScript, and GSAP.
+"# valentineScissor" 
