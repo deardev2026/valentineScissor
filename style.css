@@ -312,7 +312,7 @@ body {
   width: 100%;
   height: 100%;
   pointer-events: none;
-  z-index: 150;
+  z-index: 450;
 }
 
 .love-frame {
@@ -406,7 +406,7 @@ body {
 
   /* Move side ones to top/bottom centerish to avoid side overlap */
   .frame-5 {
-    top: 12%;
+    top: 70%;
     left: 50%;
     margin-left: -45px;
     transform: rotate(-5deg) scale(0);
