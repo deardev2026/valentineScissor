@@ -66,17 +66,15 @@ body {
 
 .envelop__title {
   position: absolute;
-  top: -10rem;
+  top: -15rem;
   width: 100%;
   text-align: center;
-  color: #fff;
-  /* Changed to white for better visibility */
+  color: #15efef;
   font-family: "Sofia", cursive;
   font-size: 1.5rem;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-  /* Added text shadow */
   z-index: 500;
-  /* Ensure it's above other elements */
+  display: none;
 }
 
 .envelop__front-paper {
@@ -322,15 +320,11 @@ body {
   width: 150px;
   height: 150px;
   clip-path: url(#heart-clip);
-  /* Use the SVG clip path */
-  /* Fallback for clip-path if SVG doesn't work as expected or for simpler shape */
-  /* clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 50% 80%, 18% 100%, 0% 38%); Not a perfect heart but similar */
   background: white;
   padding: 5px;
-  /* Border effect */
   box-sizing: border-box;
-  opacity: 1;
-  transform: scale(1);
+  opacity: 0;
+  transform: scale(0);
 }
 
 .love-frame img {
@@ -345,37 +339,37 @@ body {
 .frame-1 {
   top: 10%;
   left: 10%;
-  transform: rotate(-15deg) scale(1);
+  transform: rotate(-15deg) scale(0);
 }
 
 .frame-2 {
   top: 15%;
   right: 15%;
-  transform: rotate(15deg) scale(1);
+  transform: rotate(15deg) scale(0);
 }
 
 .frame-3 {
   bottom: 15%;
   left: 15%;
-  transform: rotate(-10deg) scale(1);
+  transform: rotate(-10deg) scale(0);
 }
 
 .frame-4 {
   bottom: 20%;
   right: 10%;
-  transform: rotate(10deg) scale(1);
+  transform: rotate(10deg) scale(0);
 }
 
 .frame-5 {
   top: 50%;
   left: 5%;
-  transform: translateY(-50%) rotate(-5deg) scale(1);
+  transform: translateY(-50%) rotate(-5deg) scale(0);
 }
 
 .frame-6 {
   top: 50%;
   right: 5%;
-  transform: translateY(-50%) rotate(5deg) scale(1);
+  transform: translateY(-50%) rotate(5deg) scale(0);
 }
 
 /* Responsive adjustments */
@@ -389,25 +383,25 @@ body {
   .frame-1 {
     top: 2%;
     left: 2%;
-    transform: rotate(-15deg) scale(1);
+    transform: rotate(-15deg) scale(0);
   }
 
   .frame-2 {
     top: 2%;
     right: 2%;
-    transform: rotate(15deg) scale(1);
+    transform: rotate(15deg) scale(0);
   }
 
   .frame-3 {
     bottom: 2%;
     left: 2%;
-    transform: rotate(-10deg) scale(1);
+    transform: rotate(-10deg) scale(0);
   }
 
   .frame-4 {
     bottom: 2%;
     right: 2%;
-    transform: rotate(10deg) scale(1);
+    transform: rotate(10deg) scale(0);
   }
 
   /* Move side ones to top/bottom centerish to avoid side overlap */
@@ -415,13 +409,13 @@ body {
     top: 12%;
     left: 50%;
     margin-left: -45px;
-    transform: rotate(-5deg) scale(1);
+    transform: rotate(-5deg) scale(0);
   }
 
   .frame-6 {
     bottom: 12%;
     right: 50%;
     margin-right: -45px;
-    transform: rotate(5deg) scale(1);
+    transform: rotate(5deg) scale(0);
   }
 }
