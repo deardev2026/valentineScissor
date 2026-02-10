@@ -147,7 +147,18 @@ function sticker() {
   // Automatically open the envelope after a short delay for better UX
   setTimeout(() => {
     envelop_transition();
+    showLoveFrames(); // Show love frames when envelope opens
   }, 250); 
+}
+
+function showLoveFrames() {
+  gsap.to(".love-frame", {
+    opacity: 1,
+    scale: 1,
+    duration: 1,
+    stagger: 0.1,
+    ease: "back.out(1.7)"
+  });
 }
 
 document.querySelector(".js-sticker").addEventListener("click", sticker);

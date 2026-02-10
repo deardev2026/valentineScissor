@@ -12,7 +12,29 @@
 
 <body class="scissors">
   <div class="bg_heart"></div>
+
+  <!-- Love Frames Container -->
+  <div class="love-frames">
+    <div class="love-frame frame-1"><img src="P1.jpg" alt="Love Frame 1"></div>
+    <div class="love-frame frame-2"><img src="P2.jpg" alt="Love Frame 2"></div>
+    <div class="love-frame frame-3"><img src="P3.jpg" alt="Love Frame 3"></div>
+    <div class="love-frame frame-4"><img src="P4.jpg" alt="Love Frame 4"></div>
+    <div class="love-frame frame-5"><img src="P5.jpg" alt="Love Frame 5"></div>
+    <div class="love-frame frame-6"><img src="P6.jpg" alt="Love Frame 6"></div>
+  </div>
+
+  <!-- SVG Clip Path Definition -->
+  <svg width="0" height="0">
+    <defs>
+      <clipPath id="heart-clip" clipPathUnits="objectBoundingBox">
+        <path
+          d="M0.5,0.887 C0.1,0.55, 0,0.35, 0,0.225 C0,0.1, 0.1,0, 0.25,0 C0.35,0, 0.45,0.05, 0.5,0.15 C0.55,0.05, 0.65,0, 0.75,0 C0.9,0, 1,0.1, 1,0.225 C1,0.35, 0.9,0.55, 0.5,0.887 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
   <div class="envelop">
+    <div class="envelop__title">Happy Valentine Day, Babe</div>
     <div class="envelop__front-paper"></div>
     <div class="envelop__back-paper"></div>
     <div class="envelop__up-paper js-up-paper"></div>
