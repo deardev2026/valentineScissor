@@ -314,7 +314,7 @@ body {
   width: 100%;
   height: 100%;
   pointer-events: none;
-  z-index: 100;
+  z-index: 450;
 }
 
 .love-frame {
@@ -329,10 +329,8 @@ body {
   padding: 5px;
   /* Border effect */
   box-sizing: border-box;
-  opacity: 0;
-  /* Hidden initially */
-  transform: scale(0);
-  /* Hidden initially */
+  opacity: 1;
+  transform: scale(1);
 }
 
 .love-frame img {
@@ -347,37 +345,37 @@ body {
 .frame-1 {
   top: 10%;
   left: 10%;
-  transform: rotate(-15deg) scale(0);
+  transform: rotate(-15deg) scale(1);
 }
 
 .frame-2 {
   top: 15%;
   right: 15%;
-  transform: rotate(15deg) scale(0);
+  transform: rotate(15deg) scale(1);
 }
 
 .frame-3 {
   bottom: 15%;
   left: 15%;
-  transform: rotate(-10deg) scale(0);
+  transform: rotate(-10deg) scale(1);
 }
 
 .frame-4 {
   bottom: 20%;
   right: 10%;
-  transform: rotate(10deg) scale(0);
+  transform: rotate(10deg) scale(1);
 }
 
 .frame-5 {
   top: 50%;
   left: 5%;
-  transform: translateY(-50%) rotate(-5deg) scale(0);
+  transform: translateY(-50%) rotate(-5deg) scale(1);
 }
 
 .frame-6 {
   top: 50%;
   right: 5%;
-  transform: translateY(-50%) rotate(5deg) scale(0);
+  transform: translateY(-50%) rotate(5deg) scale(1);
 }
 
 /* Responsive adjustments */
@@ -391,25 +389,25 @@ body {
   .frame-1 {
     top: 2%;
     left: 2%;
-    transform: rotate(-15deg) scale(0);
+    transform: rotate(-15deg) scale(1);
   }
 
   .frame-2 {
     top: 2%;
     right: 2%;
-    transform: rotate(15deg) scale(0);
+    transform: rotate(15deg) scale(1);
   }
 
   .frame-3 {
     bottom: 2%;
     left: 2%;
-    transform: rotate(-10deg) scale(0);
+    transform: rotate(-10deg) scale(1);
   }
 
   .frame-4 {
     bottom: 2%;
     right: 2%;
-    transform: rotate(10deg) scale(0);
+    transform: rotate(10deg) scale(1);
   }
 
   /* Move side ones to top/bottom centerish to avoid side overlap */
@@ -417,13 +415,13 @@ body {
     top: 12%;
     left: 50%;
     margin-left: -45px;
-    transform: rotate(-5deg) scale(0);
+    transform: rotate(-5deg) scale(1);
   }
 
   .frame-6 {
     bottom: 12%;
     right: 50%;
     margin-right: -45px;
-    transform: rotate(5deg) scale(0);
+    transform: rotate(5deg) scale(1);
   }
 }
